@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="login-page">
+      <section class="login-page-form-panel">
+        <section class="login-page-form-panel__container">
+          <div class="login-content">
+            <h1 class="login-content__heading">Welcome Back <span>👋</span></h1>
+            <p class="login-content__desc">
+              Today is a new day. It's your day. You shape it.
+              <br />
+              Sign in to start managing your projects.
+            </p>
+          </div>
+          <div class="">
+            <form
+              action="/login"
+              method="post"
+              class="login-form"
+              id="loginForm"
+            >
+              <div class="login-form__email login-form-items--container">
+                <label for="email-input" class="login-form__label">Email</label>
+                <input
+                  type="text"
+                  class="login-form__input"
+                  id="email-input"
+                  placeholder="Example@email.com"
+                  aria-describedby="emailError"
+                />
+                <p class="login-form__input--error-hide" id="emailError">
+                  Error
+                </p>
+              </div>
+
+              <div class="login-form__password login-form-items--container">
+                <label for="password-input" class="login-form__label"
+                  >Password</label
+                >
+                <input
+                  type="password"
+                  class="login-form__input"
+                  id="password-input"
+                  placeholder="At least 8 characters"
+                  aria-describedby="passwordError"
+                />
+                <p class="login-form__input--error-hide" id="passwordError">
+                  Error
+                </p>
+
+                <p class="login-form__forgot-pasword">
+                  <a href="" class="login-form__forgot-password--link"
+                    >Forgot Password?</a
+                  >
+                </p>
+              </div>
+              <button class="login-form__submit-btn" type="submit">
+                Sign in
+              </button>
+            </form>
+          </div>
+          <div class="login-options">
+            <p class="login-form__divider">Or</p>
+            <p class="login-form__divider--mobile">Or sign in with</p>
+            <button
+              class="login-options__buttons login-options__google"
+              type="button"
+            >
+              <img
+                src="./Assets/Google.png"
+                alt="goole-icon"
+                class="login-options--icons"
+              />
+              Sign in with Google
+            </button>
+            <button
+              class="login-options__buttons login-options__facebook"
+              type="button"
+            >
+              <img
+                src="/Assets/Facebook.png"
+                alt="facebook-icon"
+                class="login-options--icons"
+              />
+              Sign in with Facebook
+            </button>
+            <div class="login-options-buttons__container--mobile">
+              <button
+                class="login-options__buttons--mobile login-options__google"
+                type="button"
+              >
+                <img
+                  src="./Assets/Google.png"
+                  alt="goole-icon"
+                  class="login-options--icons"
+                />
+                Google
+              </button>
+              <button
+                class="login-options__buttons--mobile login-options__facebook"
+                type="button"
+              >
+                <img
+                  src="/Assets/Facebook.png"
+                  alt="facebook-icon"
+                  class="login-options--icons"
+                />
+                Facebook
+              </button>
+            </div>
+            <div class="login-form__bottom">
+              <p>
+                Do you have an account?
+                <a href="" class="login-form__bottom--link">Sign up</a>
+              </p>
+            </div>
+          </div>
+        </section>
+        <div class="login-form-footer">
+          <p class="login-form-footer-text">© 2023 ALL RIGHTS RESERVED</p>
+        </div>
+      </section>
+      <section class="login-page-img-panel">
+        <div
+          class="login-page-img-panel__container"
+          role="img"
+          aria-label="The banner image of the login page"
+        >
+          <img
+            src="./Assets/login-page-right-banner.jpg"
+            alt="signup-page-image"
+            class="login-image"
+          />
+        </div>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
